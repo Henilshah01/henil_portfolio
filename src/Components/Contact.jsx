@@ -1,5 +1,5 @@
 import { ArrowUpRight, CodeXml, Mail, Network } from 'lucide-react'
-import { Button } from '../components/ui/button'
+import { Button } from './ui/button'
 
 export default function Contact() {
   return <section id="contact" className="scroll-mt-20 bg-page px-6 py-20 text-ink sm:px-10 lg:px-16 lg:py-28">

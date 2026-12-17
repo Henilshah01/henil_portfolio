@@ -1,6 +1,6 @@
 import { ArrowUpRight, GraduationCap, MapPin, Trophy } from 'lucide-react'
 import { Card, CardContent } from "./ui/card";
-import { Badge } from '../components/ui/badge'
+import { Badge } from '<div className="" />ui/badge'
 
 export default function About() {
   return <section id="about" className="scroll-mt-20 bg-page px-6 py-24 text-ink sm:px-10 lg:px-16 lg:py-32">

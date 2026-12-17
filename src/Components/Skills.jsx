@@ -1,5 +1,5 @@
 import { Braces, Database, GitBranch, Smartphone, Sparkles } from 'lucide-react'
-import { Badge } from '../components/ui/badge'
+import { Badge } from './ui/badge'
 
 const groups = [
   { title: 'Frontend', Icon: Braces, items: ['HTML', 'CSS', 'JavaScript', 'React.js', 'Tailwind CSS', 'UI / UX'] },

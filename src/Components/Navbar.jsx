@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { ArrowUpRight, Menu, Moon, Sun, X } from 'lucide-react'
-import { Button } from '../components/ui/button'
+import { Button } from './ui/button'
 
 const links = [['Home', '#home'], ['About', '#about'], ['Projects', '#projects'], ['Contact', '#contact']]
 
