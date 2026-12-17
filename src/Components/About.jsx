@@ -1,5 +1,5 @@
 import { ArrowUpRight, GraduationCap, MapPin, Trophy } from 'lucide-react'
-import { Card, CardContent } from '../components/ui/card'
+import { Card, CardContent } from "./ui/card";
 import { Badge } from '../components/ui/badge'
 
 export default function About() {

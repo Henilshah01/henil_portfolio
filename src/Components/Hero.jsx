@@ -1,5 +1,5 @@
 import { ArrowDown, ArrowUpRight, Code2, MapPin } from 'lucide-react'
-import { Button } from '../components/ui/button'
+import { Button } from "./ui/button";
 import dayScene from '../assets/hero-day.webp'
 import nightScene from '../assets/hero-night.webp'
 
