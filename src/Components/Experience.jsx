@@ -32,7 +32,7 @@ export default function Experience() {
     >
       <div className="mx-auto max-w-7xl">
         <div className="mb-12">
-          <p className="mono text-[10px] uppercase tracking-[.22em] text-accent">
+          <p className="font-mono text-[10px] uppercase tracking-[.22em] text-accent">
             04 / Experience & recognition
           </p>
           <h2 className="mt-4 text-4xl font-extrabold tracking-[-.06em] text-ink sm:text-6xl">
@@ -59,7 +59,7 @@ export default function Experience() {
                       <Badge className="border-theme bg-panel-muted text-muted">
                         {role.location}
                       </Badge>
-                      <span className="mono flex items-center gap-1.5 text-[9px] text-muted">
+                      <span className="font-mono flex items-center gap-1.5 text-[9px] text-muted">
                         <CalendarDays size={12} />
                         {role.date}
                       </span>
